@@ -3,3 +3,5 @@ hello world hello git
 new edit new line
 git config --global user.name "myname"
 git config --global user.email "myemail"
+
+this is edition in hot-fix branch
